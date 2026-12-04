@@ -1,0 +1,169 @@
+﻿{
+  "segment": {
+    "startSec": 10.66,
+    "endSec": 17.04,
+    "totalFrames": 191,
+    "fps": 30
+  },
+  "anchors": [
+    {
+      "ref": "downbeat[4]",
+      "absSec": 10.66,
+      "localSec": 0.0,
+      "frame": 0
+    },
+    {
+      "ref": "downbeat[5]",
+      "absSec": 12.786,
+      "localSec": 2.126,
+      "frame": 64
+    },
+    {
+      "ref": "downbeat[6]",
+      "absSec": 14.912,
+      "localSec": 4.252,
+      "frame": 128
+    }
+  ],
+  "layout": {
+    "textX": 252,
+    "textSize": 88,
+    "baseline": 573,
+    "ink": [
+      497.5,
+      583.0
+    ],
+    "lineWidth": 1392.9,
+    "lineRight": 1644.9,
+    "hairlineY": 595,
+    "columns": [
+      480,
+      960,
+      1440
+    ],
+    "illSize": 216
+  },
+  "checks": [
+    {
+      "name": "段内重拍数量",
+      "pass": true,
+      "detail": "3 个：[0.0, 2.126, 4.252]"
+    },
+    {
+      "name": "段内重拍与段落边界一致",
+      "pass": true,
+      "detail": "段长 6.380s，3 小节 = 6.378s"
+    },
+    {
+      "name": "锚点帧号递增且首帧为 0",
+      "pass": true,
+      "detail": "帧号 [0, 64, 128]"
+    },
+    {
+      "name": "锚点间隔不小于 1 小节",
+      "pass": true,
+      "detail": "间隔 [2.126, 2.126]"
+    },
+    {
+      "name": "段末锚点留足动画时间",
+      "pass": true,
+      "detail": "锚点帧 128，总帧 191"
+    },
+    {
+      "name": "末帧早于下一段入口",
+      "pass": true,
+      "detail": "末帧 local 6.3333s，入口 local 6.3780s"
+    },
+    {
+      "name": "文案墨迹不进入上带",
+      "pass": true,
+      "detail": "墨迹顶 497.5 ≥ 240"
+    },
+    {
+      "name": "文案墨迹不进入下带",
+      "pass": true,
+      "detail": "墨迹底 583.0 ≤ 840"
+    },
+    {
+      "name": "整行不越过右安全边",
+      "pass": true,
+      "detail": "行宽 1392.9 ≤ 1668（右端 x=1644.9）"
+    },
+    {
+      "name": "金色底线在文字区内",
+      "pass": true,
+      "detail": "y=595 ≤ 840"
+    },
+    {
+      "name": "文字垂直中心为 540",
+      "pass": true,
+      "detail": "墨迹中心 540.2"
+    },
+    {
+      "name": "列网格上下带一致",
+      "pass": true,
+      "detail": "本段上下带共用列位 [480, 960, 1440]（与开头段下带 480/960/1440 同一网格）"
+    },
+    {
+      "name": "列网格等距",
+      "pass": true,
+      "detail": "间距 480 / 480"
+    },
+    {
+      "name": "插画不出画布",
+      "pass": true,
+      "detail": "左端 372，右端 1548"
+    },
+    {
+      "name": "插画上下留白对称",
+      "pass": true,
+      "detail": "上带 12–228，下带 852–1068"
+    },
+    {
+      "name": "插画不影响文字区",
+      "pass": true,
+      "detail": "上带底 228 ≤ 240；下带顶 852 ≥ 840"
+    },
+    {
+      "name": "数字滚动在下一拍前结束",
+      "pass": true,
+      "detail": "滚动 0.531s ≤ 1 拍 0.531s"
+    },
+    {
+      "name": "插画揭示时长短于 1 小节",
+      "pass": true,
+      "detail": "0.95s < 2.126s"
+    },
+    {
+      "name": "插画存在 delay_rings.png",
+      "pass": true,
+      "detail": "assets\\ill\\delay_rings.png"
+    },
+    {
+      "name": "插画存在 delay_wheat.png",
+      "pass": true,
+      "detail": "assets\\ill\\delay_wheat.png"
+    },
+    {
+      "name": "插画存在 delay_compound.png",
+      "pass": true,
+      "detail": "assets\\ill\\delay_compound.png"
+    },
+    {
+      "name": "插画存在 instant_takeout.png",
+      "pass": true,
+      "detail": "assets\\ill\\instant_takeout.png"
+    },
+    {
+      "name": "插画存在 instant_phone.png",
+      "pass": true,
+      "detail": "assets\\ill\\instant_phone.png"
+    },
+    {
+      "name": "插画存在 instant_bottle.png",
+      "pass": true,
+      "detail": "assets\\ill\\instant_bottle.png"
+    }
+  ],
+  "allPass": true
+}

@@ -1,0 +1,180 @@
+{
+  "segment": "ending",
+  "startSec": 94.46,
+  "contentEndSec": 106.12,
+  "totalEndSec": 106.4267,
+  "fps": 30,
+  "contentFrames": 350,
+  "blackFrames": 9,
+  "totalFrames": 359,
+  "pure": true,
+  "beats": [
+    {
+      "i": 0,
+      "localSec": -0.004,
+      "frame": 0,
+      "text": "所以这不是懒"
+    },
+    {
+      "i": 1,
+      "localSec": 2.25,
+      "frame": 68,
+      "text": "你不需要变成另一个人"
+    },
+    {
+      "i": 2,
+      "localSec": 4.503,
+      "frame": 135,
+      "text": "只要在还有得选的时候，晚一分钟再决定"
+    },
+    {
+      "i": 3,
+      "localSec": 6.756,
+      "frame": 203,
+      "text": "把快感往后放，把复利留给自己"
+    },
+    {
+      "i": 4,
+      "localSec": 9.01,
+      "frame": 270,
+      "text": "财富是延迟满足的奖励"
+    },
+    {
+      "i": 5,
+      "localSec": 11.263,
+      "frame": 338,
+      "text": "贫穷是及时享乐的代价（与上一拍同一句，静置）"
+    }
+  ],
+  "thesisHoldSec": 2.65,
+  "layout": {
+    "textLeft": 252,
+    "safeRight": 1668,
+    "cardCenterY": 540,
+    "thesisUpperBaseline": 478,
+    "thesisLowerBaseline": 678,
+    "sizes": {
+      "main": 96,
+      "sub": 84,
+      "thesis": 104
+    }
+  },
+  "marks": [],
+  "checks": [
+    {
+      "name": "段内拍点 6（5 次变化 + 1 次静置）",
+      "pass": true,
+      "detail": "6 个：[-0.004, 2.25, 4.503, 6.756, 9.01, 11.263]"
+    },
+    {
+      "name": "首拍落在第 0 帧内",
+      "pass": true,
+      "detail": "本地 -0.004s，比段首早 4ms"
+    },
+    {
+      "name": "内容段覆盖到硬切点",
+      "pass": true,
+      "detail": "350 帧 = 11.6667s ≥ 11.66s"
+    },
+    {
+      "name": "黑场 0.30s",
+      "pass": true,
+      "detail": "9 帧 = 0.3000s"
+    },
+    {
+      "name": "总长 11.9667s / 359 帧",
+      "pass": true,
+      "detail": "359 帧 = 11.9667s"
+    },
+    {
+      "name": "拍间隔 = 1 小节（变速后 2.2535s）",
+      "pass": true,
+      "detail": "min 2.253 / max 2.254"
+    },
+    {
+      "name": "帧号严格递增",
+      "pass": true,
+      "detail": "[0, 68, 135, 203, 270, 338]"
+    },
+    {
+      "name": "静置拍在内容段内",
+      "pass": true,
+      "detail": "帧 338 < 350"
+    },
+    {
+      "name": "前 5 拍文案逐字一致",
+      "pass": true,
+      "detail": "6 条"
+    },
+    {
+      "name": "「所以这不是懒」在尾段第一拍",
+      "pass": true,
+      "detail": "第 0 帧，主句级 96px"
+    },
+    {
+      "name": "全段无「穷人」",
+      "pass": true,
+      "detail": "已检查 6 条文本"
+    },
+    {
+      "name": "「贫穷」只在第 6 拍（103.470s）出现",
+      "pass": true,
+      "detail": "索引 [5]，秒 103.470"
+    },
+    {
+      "name": "主题句停留 2.65s 后被硬切",
+      "pass": true,
+      "detail": "2.650s（103.470 → 106.120）"
+    },
+    {
+      "name": "字号均在既有体系内",
+      "pass": true,
+      "detail": "[84, 96, 104]"
+    },
+    {
+      "name": "首句「所以这不是懒」居中不越界",
+      "pass": true,
+      "detail": "宽 576px"
+    },
+    {
+      "name": "「你不需要变成另一个人」居中不越界",
+      "pass": true,
+      "detail": "宽 960px"
+    },
+    {
+      "name": "「只要…再决定」两行不越界",
+      "pass": true,
+      "detail": "最宽 924px"
+    },
+    {
+      "name": "「把快感…留给自己」两行不越界",
+      "pass": true,
+      "detail": "最宽 588px"
+    },
+    {
+      "name": "主题句上下行不越界",
+      "pass": true,
+      "detail": "上 1040px / 下 1040px"
+    },
+    {
+      "name": "主题句不出画",
+      "pass": true,
+      "detail": "上墨迹顶 388，下墨迹底 692"
+    },
+    {
+      "name": "时间刻度 320px 且在安全区内",
+      "pass": true,
+      "detail": "320px @ 652.0"
+    },
+    {
+      "name": "本段无推算值，无需「示意」标注",
+      "pass": true,
+      "detail": "无数字滚动、无差值标签"
+    },
+    {
+      "name": "单项动效短于 1 小节",
+      "pass": true,
+      "detail": "最长 时间刻度生长 0.60s < 2.25s"
+    }
+  ]
+}

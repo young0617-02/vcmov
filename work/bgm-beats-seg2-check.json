@@ -1,0 +1,30 @@
+{
+  "fps": 30,
+  "segment": "build",
+  "startSec": 10.66,
+  "endSec": 17.04,
+  "note": "本地重拍 + 1 帧：帧序列前面多放了开头段末帧（0000.png）作参照。",
+  "downbeats": [
+    0.033333,
+    2.159333,
+    4.285333
+  ],
+  "downbeatsShiftedByOneFrame": [
+    0.033333,
+    2.159333,
+    4.285333
+  ],
+  "absoluteDownbeats": [
+    10.66,
+    12.786,
+    14.912
+  ],
+  "frameIndices": [
+    0,
+    64,
+    128
+  ],
+  "toleranceFrames": 2,
+  "durationSec": 6.3667,
+  "totalFrames": 191
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "framesDir": "build\\frames_seg2_check",
+    "fps": 30.0,
+    "frameCount": 192,
+    "durationSec": 6.4,
+    "window": {
+      "startSec": 0.0,
+      "endSec": 6.4
+    },
+    "toleranceFrames": 2,
+    "toleranceMs": 66.7,
+    "floor": 0.05,
+    "onsetRatio": 0.25
+  },
+  "downbeats": [
+    {
+      "downbeatSec": 0.033,
+      "expectedFrame": 1,
+      "expectedSec": 0.0333,
+      "matchedOnsetFrame": 1,
+      "matchedOnsetSec": 0.0333,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    },
+    {
+      "downbeatSec": 2.159,
+      "expectedFrame": 65,
+      "expectedSec": 2.1667,
+      "matchedOnsetFrame": 65,
+      "matchedOnsetSec": 2.1667,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    },
+    {
+      "downbeatSec": 4.285,
+      "expectedFrame": 129,
+      "expectedSec": 4.3,
+      "matchedOnsetFrame": 130,
+      "matchedOnsetSec": 4.3333,
+      "deviationFrames": 1,
+      "deviationMs": 33.3,
+      "pass": true
+    }
+  ],
+  "maxDeviationFrames": 1,
+  "maxDeviationMs": 33.3,
+  "allPass": true,
+  "extraChanges": [],
+  "changeSegments": [
+    {
+      "onsetFrame": 1,
+      "peakFrame": 1,
+      "endFrame": 20,
+      "frames": 20,
+      "peakDiff": 7.391
+    },
+    {
+      "onsetFrame": 65,
+      "peakFrame": 67,
+      "endFrame": 81,
+      "frames": 17,
+      "peakDiff": 0.33
+    },
+    {
+      "onsetFrame": 130,
+      "peakFrame": 132,
+      "endFrame": 143,
+      "frames": 15,
+      "peakDiff": 0.826
+    }
+  ]
+}

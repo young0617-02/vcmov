@@ -1,0 +1,30 @@
+{
+  "fps": 30,
+  "segment": "build",
+  "startSec": 10.66,
+  "endSec": 17.04,
+  "note": "本地时间 = 绝对时间 − 10.66。downbeats 用于本地窗口校验。",
+  "downbeats": [
+    0.0,
+    2.126,
+    4.252
+  ],
+  "downbeatsShiftedByOneFrame": [
+    0.033333,
+    2.159333,
+    4.285333
+  ],
+  "absoluteDownbeats": [
+    10.66,
+    12.786,
+    14.912
+  ],
+  "frameIndices": [
+    0,
+    64,
+    128
+  ],
+  "toleranceFrames": 2,
+  "durationSec": 6.3667,
+  "totalFrames": 191
+}

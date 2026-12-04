@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "framesDir": "build\\frames_seg5",
+    "fps": 30.0,
+    "frameCount": 359,
+    "durationSec": 11.9667,
+    "window": {
+      "startSec": 0.0,
+      "endSec": 11.2
+    },
+    "toleranceFrames": 2,
+    "toleranceMs": 66.7,
+    "floor": 0.05,
+    "onsetRatio": 0.25
+  },
+  "downbeats": [
+    {
+      "downbeatSec": 0.033,
+      "expectedFrame": 1,
+      "expectedSec": 0.0333,
+      "matchedOnsetFrame": 1,
+      "matchedOnsetSec": 0.0333,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    },
+    {
+      "downbeatSec": 2.283,
+      "expectedFrame": 68,
+      "expectedSec": 2.2667,
+      "matchedOnsetFrame": 68,
+      "matchedOnsetSec": 2.2667,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    },
+    {
+      "downbeatSec": 4.536,
+      "expectedFrame": 136,
+      "expectedSec": 4.5333,
+      "matchedOnsetFrame": 136,
+      "matchedOnsetSec": 4.5333,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    },
+    {
+      "downbeatSec": 6.789,
+      "expectedFrame": 204,
+      "expectedSec": 6.8,
+      "matchedOnsetFrame": 203,
+      "matchedOnsetSec": 6.7667,
+      "deviationFrames": 1,
+      "deviationMs": 33.3,
+      "pass": true
+    },
+    {
+      "downbeatSec": 9.043,
+      "expectedFrame": 271,
+      "expectedSec": 9.0333,
+      "matchedOnsetFrame": 271,
+      "matchedOnsetSec": 9.0333,
+      "deviationFrames": 0,
+      "deviationMs": 0.0,
+      "pass": true
+    }
+  ],
+  "maxDeviationFrames": 1,
+  "maxDeviationMs": 33.3,
+  "allPass": true,
+  "extraChanges": [
+    {
+      "onsetFrame": 350,
+      "peakFrame": 350,
+      "endFrame": 350,
+      "frames": 1,
+      "peakDiff": 7.428
+    }
+  ],
+  "changeSegments": [
+    {
+      "onsetFrame": 1,
+      "peakFrame": 2,
+      "endFrame": 7,
+      "frames": 7,
+      "peakDiff": 1.134
+    },
+    {
+      "onsetFrame": 68,
+      "peakFrame": 68,
+      "endFrame": 75,
+      "frames": 8,
+      "peakDiff": 3.422
+    },
+    {
+      "onsetFrame": 136,
+      "peakFrame": 136,
+      "endFrame": 148,
+      "frames": 13,
+      "peakDiff": 4.974
+    },
+    {
+      "onsetFrame": 203,
+      "peakFrame": 203,
+      "endFrame": 216,
+      "frames": 14,
+      "peakDiff": 5.56
+    },
+    {
+      "onsetFrame": 271,
+      "peakFrame": 271,
+      "endFrame": 286,
+      "frames": 16,
+      "peakDiff": 9.307
+    },
+    {
+      "onsetFrame": 350,
+      "peakFrame": 350,
+      "endFrame": 350,
+      "frames": 1,
+      "peakDiff": 7.428
+    }
+  ]
+}
